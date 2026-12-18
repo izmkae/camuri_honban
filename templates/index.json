@@ -67,6 +67,10 @@
       ],
       "settings": {}
     },
+    "camuri_tryit_qBjbcw": {
+      "type": "camuri_tryit",
+      "settings": {}
+    },
     "top_item_xUxTWh": {
       "type": "top_item",
       "settings": {
@@ -162,10 +166,6 @@
         "topAboutLink": "shopify://pages/about",
         "topAboutImg": "shopify://shop_images/top_illust_1_r.png"
       }
-    },
-    "camuri_tryit_qBjbcw": {
-      "type": "camuri_tryit",
-      "settings": {}
     },
     "1769744995210f79c8": {
       "type": "apps",
@@ -269,11 +269,11 @@
   },
   "order": [
     "01d42623-6eea-41c0-935c-b7f7eeedaae6",
+    "camuri_tryit_qBjbcw",
     "top_item_xUxTWh",
     "top_item_QmdXFQ",
     "top_item_LJhPML",
     "top_about_F9UPNq",
-    "camuri_tryit_qBjbcw",
     "1769744995210f79c8",
     "top_contents_wVXE7f",
     "top_jornal_drLd3i",
