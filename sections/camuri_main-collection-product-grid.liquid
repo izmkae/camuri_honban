@@ -28,7 +28,29 @@
 {%- endstyle -%}
 
 <div class="section-{{ section.id }}-padding gradient color-{{ section.settings.color_scheme }}" id="productList">
+  {%- if section.settings.show_collection_intro -%}
+    <style>
+      #productList .collectionIntro { padding: 9.81vw 10.31vw 4vw; }
+      #productList .collectionIntro__title { padding: 0; font-size: clamp(28px, 2.8vw, 40px); line-height: 1.4; }
+      #productList .collectionIntro__text { margin-top: 20px; font-size: 16px; line-height: 1.9; }
+      #productList .collectionIntro__text p { margin: 0 0 14px; }
+      #productList .collectionIntro__text a { text-decoration: underline; text-underline-offset: 4px; }
+      @media screen and (max-width: 800px) {
+        #productList .collectionIntro { padding: 0 4vw; }
+        #productList .collectionIntro__title { font-size: min(5.1vw, 24px); letter-spacing: 0; }
+        #productList .collectionIntro__text { margin-top: 14px; font-size: 14px; line-height: 1.8; }
+        #productList .collectionIntro__text p { margin-bottom: 10px; }
+      }
+    </style>
+    <div class="collectionIntro">
+      <h2 class="pageTitle collectionIntro__title">{{ collection.title | escape }}</h2>
+      {%- if collection.description != blank -%}
+        <div class="collectionIntro__text">{{ collection.description }}</div>
+      {%- endif -%}
+    </div>
+  {%- else -%}
   <h2 class="pageTitle">ITEM</h2>
+  {%- endif -%}
   {%- paginate collection.products by section.settings.products_per_page -%}
     {% comment %} Sort is the first tabbable element when filter type is vertical {% endcomment %}
     {%- if section.settings.enable_sorting and section.settings.filter_type == 'vertical' -%}
@@ -187,6 +209,13 @@
   "name": "［camuri］商品グリッド",
   "class": "section",
   "settings": [
+    {
+      "type": "checkbox",
+      "id": "show_collection_intro",
+      "default": false,
+      "label": "コレクション名と説明文を表示",
+      "info": "オフのときは見出しに「ITEM」と表示します。"
+    },
     {
       "type": "range",
       "id": "products_per_page",
