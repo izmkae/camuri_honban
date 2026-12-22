@@ -1,0 +1,200 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "camuri-product",
+      "blocks": {
+        "subtitle_y6RFMz": {
+          "type": "subtitle",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "product_no_GgdeCp": {
+          "type": "product_no",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "trustoo_io_reviews_star_rating_widget_cHj9ED": {
+          "type": "shopify://apps/cwilltrustoo-reviews/blocks/star-rating-widget/c8f15077-6475-4e86-ad06-b66038d5ba2c",
+          "settings": {
+            "star_size": 20,
+            "font_size": 16,
+            "text_color": "#585858",
+            "block_aligment": "flex-start",
+            "rating_decimal_places": "1",
+            "margin_top": 10,
+            "margin_bottom": 0
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "recustomer_try_button_egTEjE": {
+          "type": "shopify://apps/recustomer/blocks/try_button/aa6f55cc-eb64-4540-85cc-fe63446a301b",
+          "settings": {
+            "button_block_margin_top": 0,
+            "button_block_margin_bottom": 0,
+            "button_text": "今すぐ自宅で試着する - ¥0",
+            "button_text_color": "rgba(0,0,0,0)",
+            "button_classes": "button button--full-width",
+            "trial_description": "7日間の自宅で無料試着の後にお支払い!",
+            "description_text_color": "rgba(0,0,0,0)",
+            "form_selector": "form[action*='/add']:not([id*='installment'])",
+            "add_cart_selector": "button[name='add']",
+            "variant_picker_selector": "variant-picker",
+            "add_cart_text_selector": "",
+            "product_ref": "",
+            "trial_display_behavior_script": "",
+            "popup_enabled": true,
+            "popup_custom_html": "<div class=\"rcmr-popup-content\">\n<div class=\"rcmr-popup-content-gap\">\n<div class=\"rcmr-popup-tag\">TRY BEFORE YOU BUY</div>\n<div>\n<h1 class=\"rcmr-popup-title\">お試し購入とは？</h1>\n<p class=\"rcmr-popup-description\">購入前に試せる、新しいショッピング体験</p>\n</div>\n<div class=\"rcmr-popup-check-cart\">\n<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M9 11L12 14L22 4\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M21 12V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3H16\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg><span>7日間</span>\n</div>\n</div>\n<div class=\"rcmr-popup-content-gap rcmr-popup-gray\">\n<div class=\"rcmr-popup-icon-item\">\n<div class=\"rcmr-popup-icon-container\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.707 15.293C4.077 15.923 4.523 17 5.414 17H17M17 13V17M17 17C15.895 17 15 17.895 15 19C15 20.105 15.895 21 17 21C18.105 21 19 20.105 19 19C19 17.895 18.105 17 17 17ZM9 19C9 20.105 8.105 21 7 21C5.895 21 5 20.105 5 19C5 17.895 5.895 17 7 17C8.105 17 9 17.895 9 19Z\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></div>\n<div class=\"rcmr-popup-item-content\">\n<div class=\"rcmr-popup-item-title\">0円で注文</div>\n<div class=\"rcmr-popup-item-description\">カートに入れて注文。お支払いは0円</div>\n</div>\n</div>\n<div class=\"rcmr-popup-icon-item\">\n<div class=\"rcmr-popup-icon-container\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13 16V6C13 5.44772 12.5523 5 12 5H4C3.44772 5 3 5.44772 3 6V16C3 16.5523 3.44772 17 4 17H5M13 16C13 16.5523 12.5523 17 12 17H9M13 16L13 8C13 7.44772 13.4477 7 14 7H18.5862C18.8252 7 19.0501 7.10026 19.2086 7.27208L20.7914 8.72792C20.9499 8.89974 21.0338 9.12478 21.0338 9.36379V16C21.0338 16.5523 20.5861 17 20.0338 17H19M13 16C13 17.1046 13.8954 18 15 18C16.1046 18 17 17.1046 17 16C17 14.8954 16.1046 14 15 14C13.8954 14 13 14.8954 13 16ZM5 17C5 18.1046 5.89543 19 7 19C8.10457 19 9 18.1046 9 17M5 17C5 15.8954 5.89543 15 7 15C8.10457 15 9 15.8954 9 17\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></div>\n<div class=\"rcmr-popup-item-content\">\n<div class=\"rcmr-popup-item-title\">自宅でお試し</div>\n<div class=\"rcmr-popup-item-description\">商品到着後から7日間ご自宅でお試し</div>\n</div>\n</div>\n<div class=\"rcmr-popup-icon-item\">\n<div class=\"rcmr-popup-icon-container\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M7 10L12 5L17 10M17 14L12 19L7 14\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></div>\n<div class=\"rcmr-popup-item-content\">\n<div class=\"rcmr-popup-item-title\">返品/交換もOK</div>\n<div class=\"rcmr-popup-item-description\">簡単返品手続き・返品送料も無料</div>\n</div>\n</div>\n<div class=\"rcmr-popup-icon-item\">\n<div class=\"rcmr-popup-icon-container\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"2\"></rect><path d=\"M3 10H21\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M7 15H10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"></path></svg></div>\n<div class=\"rcmr-popup-item-content\">\n<div class=\"rcmr-popup-item-title\">キープした分だけお支払い</div>\n<div class=\"rcmr-popup-item-description\">返品せずキープした商品のみ請求</div>\n</div>\n</div>\n</div>\n</div>"
+          }
+        },
+        "fuji3_wishlist_add_btn_QLFVwA": {
+          "type": "shopify://apps/mf-wishlist/blocks/add-btn/d1baf985-85f5-4ef5-b595-4e973811d187",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "subtitle_y6RFMz",
+        "title",
+        "product_no_GgdeCp",
+        "price",
+        "trustoo_io_reviews_star_rating_widget_cHj9ED",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "recustomer_try_button_egTEjE",
+        "fuji3_wishlist_add_btn_QLFVwA",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "show_tryit_under_cart": true
+      }
+    },
+    "173275896593e941bc": {
+      "type": "apps",
+      "blocks": {
+        "trustoo_io_reviews_review_widget_JeLrca": {
+          "type": "shopify://apps/cwilltrustoo-reviews/blocks/review-widget/c8f15077-6475-4e86-ad06-b66038d5ba2c",
+          "settings": {
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "trustoo_io_reviews_review_widget_JeLrca"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "camuri_featured_blog_9htbbX": {
+      "type": "camuri-featured-blog",
+      "settings": {
+        "article1": "journal/customerreviews",
+        "article2": "journal/2026ss_denim2",
+        "article3": "journal/knit-kikaku4",
+        "article4": "journal/baseball-cap-deep-rearrival1"
+      }
+    },
+    "camuri_related-products": {
+      "type": "camuri_related-products",
+      "name": "［camuri］関連商品",
+      "settings": {
+        "products_to_show": 10,
+        "columns_desktop": 4,
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_rating": true,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "17327588365bfe1dbe": {
+      "type": "apps",
+      "blocks": {
+        "trustwill_trustoo_barrage_carousel_QBDzkw": {
+          "type": "shopify://apps/cwilltrustoo-reviews/blocks/barrage-carousel/c8f15077-6475-4e86-ad06-b66038d5ba2c",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "trustwill_trustoo_barrage_carousel_QBDzkw"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "camuri_featured_blog_Gb77Ab": {
+      "type": "camuri-featured-blog",
+      "settings": {
+        "article1": "",
+        "article2": "",
+        "article3": "",
+        "article4": ""
+      }
+    },
+    "camuri_tryit_DbbEVf": {
+      "type": "camuri_tryit",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "camuri_tryit_DbbEVf",
+    "173275896593e941bc",
+    "camuri_featured_blog_9htbbX",
+    "camuri_related-products",
+    "17327588365bfe1dbe",
+    "camuri_featured_blog_Gb77Ab"
+  ]
+}

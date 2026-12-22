@@ -251,6 +251,9 @@
 		</div>
 		{%- endcase -%}
 	{%- endfor -%}
+	{%- if section.settings.show_tryit_under_cart -%}
+		{% render 'camuri-tryit-list' %}
+	{%- endif -%}
 	
 	</div> 
 </section>
@@ -2068,6 +2071,12 @@
 		}
 	],
 	"settings": [
+		{
+			"type": "checkbox",
+			"id": "show_tryit_under_cart",
+			"default": false,
+			"label": "カートボタンの下に「TRY IT!」を表示"
+		},
 		{
 			"type": "checkbox",
 			"id": "enable_sticky_info",
