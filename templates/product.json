@@ -118,7 +118,8 @@
         "hide_variants": true,
         "enable_video_looping": false,
         "padding_top": 0,
-        "padding_bottom": 0
+        "padding_bottom": 0,
+        "show_tryit_under_cart": true
       }
     },
     "173275896593e941bc": {
@@ -188,8 +189,8 @@
     }
   },
   "order": [
-    "camuri_tryit_DbbEVf",
     "main",
+    "camuri_tryit_DbbEVf",
     "173275896593e941bc",
     "camuri_featured_blog_9htbbX",
     "camuri_related-products",
