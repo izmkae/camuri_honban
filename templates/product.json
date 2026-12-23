@@ -152,7 +152,7 @@
       "type": "camuri_related-products",
       "name": "［camuri］関連商品",
       "settings": {
-        "products_to_show": 10,
+        "products_to_show": 8,
         "columns_desktop": 4,
         "image_ratio": "adapt",
         "image_shape": "default",

@@ -20,6 +20,29 @@
   }
 {%- endstyle -%}
 
+<style>
+  #relatedProductSec .related-products.page-width { max-width: none; padding-left: 0; padding-right: 0; }
+  .relatedList { display: grid; grid-template-columns: repeat({{ section.settings.columns_desktop }}, minmax(0, 1fr)); gap: 48px 32px; margin: 0; padding: 0; list-style: none; }
+  .relatedList__link { display: block; color: #000; text-decoration: none; }
+  .relatedList__img { position: relative; overflow: hidden; }
+  .relatedList__img img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; transition: opacity 0.3s; }
+  .relatedList__link:hover img { opacity: 0.7; }
+  .relatedList__soldout { position: absolute; top: 0; left: 0; padding: 4px 10px; background: #000; color: #fff; font-size: 11px; line-height: 1.5; }
+  .relatedList p { margin: 0; letter-spacing: 0.02em; }
+  .relatedList .relatedList__title { margin-top: 14px; font-size: 17px; font-weight: 600; line-height: 1.4; }
+  .relatedList .relatedList__price { margin-top: 6px; font-size: 16px; font-weight: 600; line-height: 1.4; }
+  .relatedList .relatedList__price span { font-size: 11px; }
+  .relatedList .relatedList__review { display: flex; align-items: center; margin-top: 6px; font-size: 13px; line-height: 1.4; }
+  .relatedList__review svg { flex: 0 0 14px; margin-right: 4px; }
+  .relatedList__count { color: #585858; }
+  @media screen and (max-width: 800px) {
+    html #relatedProductSec { padding: 10vw 4vw; }
+    .relatedList { grid-template-columns: repeat({{ section.settings.columns_mobile }}, minmax(0, 1fr)); gap: 32px 16px; }
+    .relatedList .relatedList__title { margin-top: 12px; font-size: 15px; }
+    .relatedList .relatedList__price { font-size: 15px; }
+  }
+</style>
+
 <section id="relatedProductSec">
   <h2>関連商品</h2> 
    <product-recommendations
@@ -27,22 +50,36 @@
     data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit={{ section.settings.products_to_show }}"
   >
     {% if recommendations.performed and recommendations.products_count > 0 %}
-      <h2 class="related-products__heading inline-richtext {{ section.settings.heading_size }}">
-        {{ section.settings.heading }}
-      </h2>
-      <ul
-        class="grid product-grid grid--{{ section.settings.columns_desktop }}-col-desktop grid--{{ section.settings.columns_mobile }}-col-tablet-down"
-        role="list"
-      >
+      <ul class="relatedList" role="list">
         {% for recommendation in recommendations.products %}
-          <li class="grid__item">
-            {% render 'card-product',
-              card_product: recommendation,
-              media_aspect_ratio: section.settings.image_ratio,
-              image_shape: section.settings.image_shape,
-              show_secondary_image: section.settings.show_secondary_image,
-              show_rating: section.settings.show_rating
-            %}
+          <li class="relatedList__item">
+            <a class="relatedList__link" href="{{ recommendation.url }}">
+              <div class="relatedList__img">
+                {%- if recommendation.featured_image -%}
+                  <img
+                    src="{{ recommendation.featured_image | image_url: width: 600 }}"
+                    srcset="{{ recommendation.featured_image | image_url: width: 360 }} 360w, {{ recommendation.featured_image | image_url: width: 600 }} 600w"
+                    sizes="(min-width: 801px) 19vw, 45vw"
+                    alt="{{ recommendation.title | escape }}"
+                    width="600"
+                    height="720"
+                    loading="lazy"
+                  >
+                {%- endif -%}
+                {%- if recommendation.available == false -%}
+                  <span class="relatedList__soldout">SOLD OUT</span>
+                {%- endif -%}
+              </div>
+              <p class="relatedList__title">{{ recommendation.title | escape }}</p>
+              <p class="relatedList__price">{{ recommendation.price | money }}<span>（税込）</span></p>
+              {%- assign review_count = recommendation.metafields.reviews.rating_count.value | default: 0 | plus: 0 -%}
+              {%- if section.settings.show_rating and review_count > 0 -%}
+                <p class="relatedList__review">
+                  <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24"><path fill="#ffa500" d="M12 1.8l3.1 6.5 7.1.9-5.2 4.9 1.3 7-6.3-3.4-6.3 3.4 1.3-7L1.8 9.2l7.1-.9z"/></svg>
+                  <span class="visually-hidden">評価</span>{{ recommendation.metafields.reviews.rating.value.rating | round: 1 }}<span class="relatedList__count">（{{ review_count }}件）</span>
+                </p>
+              {%- endif -%}
+            </a>
           </li>
         {% endfor %}
       </ul>
